@@ -8,8 +8,7 @@ Hands-on security operations, network defense, endpoint hardening, and threat ma
 | :--- | :--- | :--- | :--- |
 | [01-network-defense](./01-network-defense) | Packet Analysis & Firewall Hardening | Wireshark, TCP/IP, `iptables`, ACLs | Completed |
 | [02-endpoint-security](./02-endpoint-security) | Linux Hardening & Event Log Triage | Linux, Windows Event Viewer, Bash, PowerShell | Completed |
-| `03-threat-management` | Incident Response & Vulnerability Triage | SIEM Logs, MITRE ATT&CK, Playbooks | In Progress |
-
+| [03-threat-management](./03-threat-management) | Incident Response & Vulnerability Triage | NIST 800-61, MITRE ATT&CK, CVSS v3.1, Playbooks | Completed |
 ## Core Competencies Demonstrated
 * **Network Defense:** Packet capture analysis, anomaly detection, firewall rule & ACL configuration.
 * **SOC Operations:** Indicator of Compromise (IOC) extraction, alert triage, and incident documentation.
