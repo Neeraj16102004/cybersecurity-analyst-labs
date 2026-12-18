@@ -1,0 +1,19 @@
+```text
+# ==========================================
+# Reusable Wireshark SOC Display Filters
+# ==========================================
+
+# Reconnaissance & Port Scanning
+tcp.flags.syn == 1 && tcp.flags.ack == 0
+tcp.flags.reset == 1
+
+# Suspicious HTTP / Web Traffic
+http.request.method == "POST"
+http.response.code >= 400
+
+# DNS Analysis
+dns.flags.response == 0
+dns.qry.type == 16
+
+# SSH & Telnet Traffic
+tcp.port == 22 || tcp.port == 23
